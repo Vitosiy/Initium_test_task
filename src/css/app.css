@@ -23,3 +23,20 @@ canvas {
     user-select: none;
     pointer-events: none;
 }
+
+.shop-label {
+    color: #ffffff;
+}
+
+.shop-info-bubble {
+    background: rgba(255, 255, 255);
+    color: #222;
+    padding: 8px 10px;
+    borderRadius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    fontSize: 12px;
+    lineHeight: 1.35;
+    minWidth: 180px;
+    boxShadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    z-index: 99999;
+}
