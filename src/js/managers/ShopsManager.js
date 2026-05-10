@@ -5,11 +5,12 @@ import ShopData from '../objects/ShopData';
 export default class ShopsManager {
     constructor(count = 100, packOptions = {}) {
         this.shops = this.createShops(count);
+        this.shopsGrid = []
 
         //Можно дополнительно отсортировать по ширине, но мне не нравится, как это выглядит на сцене
         //this.shops = this.shops.sort((a, b) => b.width - a.width)
 
-        this.packShops(packOptions);
+        this.shops = this.packShops(packOptions);
     }
 
     createShops(count) {
@@ -71,6 +72,7 @@ export default class ShopsManager {
 
             currentZ += rowDepth + rowGap;
         });
+        this.shopsGrid = rows.slice();
 
         return this.shops;
     }
